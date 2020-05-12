@@ -1,1 +1,3 @@
-Welcome to the UAT_MS539 wiki!
+UAT MS539 - Final Project
+
+Type: Incremental Game Platform: C# .NET WPF
