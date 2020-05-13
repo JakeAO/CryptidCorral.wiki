@@ -1,7 +1,7 @@
 The core gameplay of Cryptid Corral is focused around spending time during in-game weekdays raising your monster by controlling their diet and training regimen, so that on Saturday's your monster can compete in colosseum battles against other monsters and earn items, money, and renown. This process repeats week after week with your monster growing more powerful and successful until enough weeks pass that they eventually need to retire due to old age.
 
 ## Daily Diet
-Each day you'll need to choose a food item for your monster to enjoy throughout the day. Foods come in various types which each affect your monster differently, from increasing their Morale to boosting the effectiveness of specific types of training regimen. You'll always have basic food available at your Corral, but food with property-boosting effects will need to be purchased in the Town or crafted in the Corral's Kitchen.
+Each day you'll need to choose a food item for your monster to enjoy throughout the day. Foods come in various types which each affect your monster differently, from increasing their Morale to boosting the effectiveness of specific types of training regimen. You'll always have basic food available at your Corral, but food with property-boosting effects will need to be purchased in the Town or won from the Colosseum.
 
 ## Rest
 Each day you'll have the option of letting your monster rest. This will prevent them from taking part in a training regimen, but will increase their Morale and afford you the time to visit the Town or Colosseum with that time.
@@ -9,7 +9,7 @@ Each day you'll have the option of letting your monster rest. This will prevent 
 ## Train
 Each day you'll have the option to set your monster onto one or more training regimens to boost their statistics. Training regimens take a varied amount of time and can have varied results based on the regimen's quality, your monster's current statistics, and your monster's Morale and Luck. Certain food items can also boost the success rate of a day's regimens or increase their affect on your monster's statistics.
 
-## Corral Kitchen
+## Corral Kitchen [Stretch]
 Any time when idling at the Corral you can access the Corral Kitchen, which allows you to combine Food items that you possess to create new and more powerful Food items with increased effects.
 
 ## Go To Town
